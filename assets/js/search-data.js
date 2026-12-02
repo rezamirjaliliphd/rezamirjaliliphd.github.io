@@ -69,9 +69,9 @@ ninja.data = [{
           description: "An LSTM trained on eight years of AAPL data, judged on direction rather than on loss.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/lstm-stock-forecasting/";
-            },},{id: "projects-mothership-amp-drone-routing",
-          title: 'mothership &amp;amp; drone routing',
-          description: "An exact branch-and-price-and-cut algorithm for coordinating a support vehicle with a fleet of delivery drones.",
+            },},{id: "projects-support-vehicle-drone-routing",
+          title: 'support-vehicle drone routing',
+          description: "An exact branch-price-and-cut algorithm that aggregates sortie columns across identical drones, and what it shows about sortie flexibility, hovering and support-only operation.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/mothership-drone-routing/";
             },},{id: "projects-network-resilience-after-snow-storms",
