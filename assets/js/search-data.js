@@ -23,13 +23,6 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/projects/";
           },
-        },{id: "nav-code",
-          title: "Code",
-          description: "Open-source work I can share publicly — applied machine learning, reinforcement learning, and this site. A research prototype for learned ESPPRC pricing is included; most dissertation code is kept private.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/repositories/";
-          },
         },{id: "nav-cv",
           title: "CV",
           description: "Education, research experience, publications, and technical skills. The PDF version is linked from the icon on the right.",
@@ -54,6 +47,11 @@ ninja.data = [{
           description: "Optuna-driven tuning of a convolutional network, optimising for search efficiency rather than raw accuracy.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/cnn-hyperparameter-search/";
+            },},{id: "projects-learned-path-construction-for-espprc-pricing",
+          title: 'learned path construction for ESPPRC pricing',
+          description: "A graph neural network policy, trained with REINFORCE, that builds resource-feasible negative reduced-cost paths for column-generation pricing.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/espprc-gnn-rl/";
             },},{id: "projects-learning-cutting-planes",
           title: 'learning cutting planes',
           description: "Deep Q-learning for generating Chvátal–Gomory cuts, plus a hybrid inequality family.",
