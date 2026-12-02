@@ -46,7 +46,7 @@
   contents:
     - title: Research Assistant
       institution: Systems Optimization and Computing Laboratory (SOCL), University of Houston
-      year: 2023 - 2026
+      year: 2020 - 2026
       description:
         - Built an exact branch-price-and-cut algorithm for the Support-Vehicle Drone Routing Problem around an
           aggregated master formulation, proving optimality for 420 of 600 instances against 218 for a compact formulation.
