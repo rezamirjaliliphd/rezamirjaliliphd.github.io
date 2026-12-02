@@ -59,7 +59,7 @@ ninja.data = [{
               window.location.href = "/projects/learning-cutting-planes/";
             },},{id: "projects-learning-to-price",
           title: 'learning to price',
-          description: "Deep reinforcement learning for prioritizing pricing subproblems inside column generation.",
+          description: "Deep reinforcement learning that chooses which pricing subproblems from the pool to solve in each column-generation round.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/learning-to-price/";
             },},{id: "projects-stock-price-forecasting-with-lstm",
