@@ -25,7 +25,7 @@ ninja.data = [{
           },
         },{id: "nav-code",
           title: "Code",
-          description: "Open-source work I can share publicly — applied machine learning, reinforcement learning, and this site. Research code from my dissertation is kept private.",
+          description: "Open-source work I can share publicly — applied machine learning, reinforcement learning, and this site. A research prototype for learned ESPPRC pricing is included; most dissertation code is kept private.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/repositories/";
