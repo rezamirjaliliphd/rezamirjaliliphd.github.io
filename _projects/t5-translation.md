@@ -32,18 +32,12 @@ distribution, and three epochs is not enough to close that gap. The relative imp
 the meaningful signal.
 
 
-### Notebook
+### Walkthrough
 
 <a href="https://colab.research.google.com/github/rezamirjaliliphd/t5-translation-opus/blob/main/t5-translation-opus.ipynb" target="_blank" rel="noopener"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>
 
-{::nomarkdown}
-{% assign jupyter_path = "assets/jupyter/t5-translation.ipynb" | relative_url %}
-{% capture notebook_exists %}{% file_exists assets/jupyter/t5-translation.ipynb %}{% endcapture %}
-{% if notebook_exists == "true" %}
-  {% jupyter_notebook jupyter_path %}
-{% else %}
-  <p>The notebook could not be loaded. It is on <a href="https://github.com/rezamirjaliliphd/t5-translation-opus">GitHub</a>.</p>
-{% endif %}
-{:/nomarkdown}
+Every cell below is from the notebook, with its saved output. Open it in Colab to run it yourself.
+
+{% include notebooks/t5-translation.md %}
 
 [Code on GitHub](https://github.com/rezamirjaliliphd/t5-translation-opus)

@@ -29,18 +29,12 @@ tomorrow's price is close to today's. Reporting dollar-scale error and direction
 against a naive baseline is the natural next step.
 
 
-### Notebook
+### Walkthrough
 
 <a href="https://colab.research.google.com/github/rezamirjaliliphd/lstm-stock-prediction/blob/main/Lstm%20apple%20stock.ipynb" target="_blank" rel="noopener"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>
 
-{::nomarkdown}
-{% assign jupyter_path = "assets/jupyter/lstm-stock-forecasting.ipynb" | relative_url %}
-{% capture notebook_exists %}{% file_exists assets/jupyter/lstm-stock-forecasting.ipynb %}{% endcapture %}
-{% if notebook_exists == "true" %}
-  {% jupyter_notebook jupyter_path %}
-{% else %}
-  <p>The notebook could not be loaded. It is on <a href="https://github.com/rezamirjaliliphd/lstm-stock-prediction">GitHub</a>.</p>
-{% endif %}
-{:/nomarkdown}
+Every cell below is from the notebook, with its saved output. Open it in Colab to run it yourself.
+
+{% include notebooks/lstm-stock-forecasting.md %}
 
 [Code on GitHub](https://github.com/rezamirjaliliphd/lstm-stock-prediction)

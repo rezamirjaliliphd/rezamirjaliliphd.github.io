@@ -35,32 +35,20 @@ Pruning does most of the work here: weak trials are stopped after a few epochs i
 running to the end.
 
 
-### Notebook: baseline CNN
+### Walkthrough: baseline CNN
 
 <a href="https://colab.research.google.com/github/rezamirjaliliphd/cnn-optuna-cifar10/blob/main/Cfar10%20CNN.ipynb" target="_blank" rel="noopener"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>
 
-{::nomarkdown}
-{% assign jupyter_path = "assets/jupyter/cifar10-cnn-baseline.ipynb" | relative_url %}
-{% capture notebook_exists %}{% file_exists assets/jupyter/cifar10-cnn-baseline.ipynb %}{% endcapture %}
-{% if notebook_exists == "true" %}
-  {% jupyter_notebook jupyter_path %}
-{% else %}
-  <p>The notebook could not be loaded. It is on <a href="https://github.com/rezamirjaliliphd/cnn-optuna-cifar10">GitHub</a>.</p>
-{% endif %}
-{:/nomarkdown}
+Every cell below is from the notebook, with its saved output. Open it in Colab to run it yourself.
 
-### Notebook: Optuna search
+{% include notebooks/cifar10-cnn-baseline.md %}
+
+### Walkthrough: Optuna search
 
 <a href="https://colab.research.google.com/github/rezamirjaliliphd/cnn-optuna-cifar10/blob/main/cfar10%20optuna%20tune%20hyperparameter.ipynb" target="_blank" rel="noopener"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>
 
-{::nomarkdown}
-{% assign jupyter_path = "assets/jupyter/cifar10-optuna-search.ipynb" | relative_url %}
-{% capture notebook_exists %}{% file_exists assets/jupyter/cifar10-optuna-search.ipynb %}{% endcapture %}
-{% if notebook_exists == "true" %}
-  {% jupyter_notebook jupyter_path %}
-{% else %}
-  <p>The notebook could not be loaded. It is on <a href="https://github.com/rezamirjaliliphd/cnn-optuna-cifar10">GitHub</a>.</p>
-{% endif %}
-{:/nomarkdown}
+Every cell below is from the notebook, with its saved output. Open it in Colab to run it yourself.
+
+{% include notebooks/cifar10-optuna-search.md %}
 
 [Code on GitHub](https://github.com/rezamirjaliliphd/cnn-optuna-cifar10)
