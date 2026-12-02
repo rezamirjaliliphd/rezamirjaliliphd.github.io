@@ -1,9 +1,0 @@
-{% assign r = include.repository %}
-{% assign name = r.repo | split: '/' | last %}
-<div class="repo repo-card p-2">
-  <a class="repo-card-inner" href="https://github.com/{{ r.repo }}" target="_blank" rel="noopener">
-    <div class="repo-card-title"><i class="fa-solid fa-book-bookmark"></i> {{ name }}</div>
-    <p class="repo-card-desc">{{ r.description }}</p>
-    {% if r.language %}<div class="repo-card-lang"><i class="fa-solid fa-code"></i> {{ r.language }}</div>{% endif %}
-  </a>
-</div>

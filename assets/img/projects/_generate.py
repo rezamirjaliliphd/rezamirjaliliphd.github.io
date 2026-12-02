@@ -358,6 +358,47 @@ def grid_policy() -> list[str]:
     return body
 
 
+def path_construction() -> list[str]:
+    """A policy builds a source-to-sink path; masked arcs are dashed."""
+    body = []
+    pts = {
+        0: (150, 375), 1: (330, 210), 2: (330, 540), 3: (520, 130), 4: (520, 375),
+        5: (520, 620), 6: (710, 230), 7: (710, 500), 8: (880, 140), 9: (880, 375),
+        10: (880, 610), 11: (1050, 375),
+    }
+    arcs = [(0, 1), (0, 2), (1, 3), (1, 4), (2, 4), (2, 5), (3, 6), (4, 6), (4, 7),
+            (5, 7), (6, 8), (6, 9), (7, 9), (7, 10), (8, 11), (9, 11), (10, 11), (3, 8), (5, 10)]
+    chosen = [(0, 2), (2, 4), (4, 6), (6, 9), (9, 11)]
+    masked = [(1, 3), (5, 10), (7, 10), (3, 8)]
+    for a, b in arcs:
+        if (a, b) in chosen:
+            continue
+        (x1, y1), (x2, y2) = pts[a], pts[b]
+        if (a, b) in masked:
+            body.append(line(x1, y1, x2, y2, ROSE, 2.2, 0.55, dash="8 10"))
+        else:
+            body.append(line(x1, y1, x2, y2, SLATE_LIGHT, 2.2, 0.35))
+    d = "M " + " L ".join(f"{pts[a][0]} {pts[a][1]}" for a, _ in chosen) + f" L {pts[11][0]} {pts[11][1]}"
+    body.append(path(d, TEAL, 7, 0.25))
+    body.append(path(d, TEAL, 3.5, 1.0))
+    on_path = {a for a, _ in chosen} | {11}
+    for k, (x, y) in pts.items():
+        if k in (0, 11):
+            body.append(dot(x, y, 26, AMBER, 0.22))
+            body.append(dot(x, y, 15, AMBER))
+        elif k in on_path:
+            body.append(dot(x, y, 20, TEAL, 0.22))
+            body.append(dot(x, y, 11, TEAL))
+        else:
+            body.append(dot(x, y, 10, SLATE))
+    # attention fan from the current node to its candidate successors
+    cx, cy = pts[6]
+    for k in (8, 9):
+        x, y = pts[k]
+        body.append(line(cx, cy, x, y, AMBER, 1.6, 0.5, dash="3 7"))
+    return body
+
+
 MOTIFS = {
     "mothership-routing": (mothership_routing, 7),
     "drl-pricing": (branch_tree, 11),
@@ -368,6 +409,7 @@ MOTIFS = {
     "cnn-optuna": (conv_stack, 23),
     "t5-translation": (seq2seq, 29),
     "qlearning-path": (grid_policy, 31),
+    "espprc-gnn-rl": (path_construction, 37),
 }
 
 if __name__ == "__main__":
