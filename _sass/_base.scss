@@ -544,6 +544,42 @@ footer.sticky-bottom {
   }
 }
 
+.repo-card {
+  width: 100%;
+  align-self: stretch;
+
+  .repo-card-inner {
+    display: block;
+    height: 100%;
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 6px;
+    color: var(--global-text-color);
+    text-align: left;
+    text-decoration: none;
+  }
+
+  .repo-card-inner:hover {
+    border-color: var(--global-theme-color);
+  }
+
+  .repo-card-title {
+    color: var(--global-theme-color);
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+  }
+
+  .repo-card-desc {
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .repo-card-lang {
+    font-size: 0.8rem;
+    color: var(--global-text-color-light);
+  }
+}
+
 // Blog
 
 .header-bar {

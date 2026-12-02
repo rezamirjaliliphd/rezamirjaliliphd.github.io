@@ -2,7 +2,7 @@
 layout: page
 permalink: /repositories/
 title: Code
-description: Open-source work I can share publicly — applied machine learning, reinforcement learning, and this site. Research code from my dissertation is kept private.
+description: Open-source work I can share publicly — applied machine learning, reinforcement learning, and this site. A research prototype for learned ESPPRC pricing is included; most dissertation code is kept private.
 nav: true
 nav_order: 4
 ---
@@ -44,7 +44,7 @@ nav_order: 4
 
 ### A note on what is not here
 
-My dissertation work — the branch-and-price-and-cut framework, the DRL-assisted pricing
-subproblem, and the learned cut-generation heuristics — is not released as open source
-while the underlying papers are still in preparation. If you would like to discuss the
-methods or see the implementation, please [get in touch](mailto:{{ site.data.socials.email }}).
+The GNN pricing heuristic above is a public research prototype. The full branch-and-price-and-cut
+framework from my dissertation and the learned cut-generation code are not released while the
+underlying papers are in preparation. If you would like to discuss the methods or see the
+implementation, please [get in touch](mailto:{{ site.data.socials.email }}).
