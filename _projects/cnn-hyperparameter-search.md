@@ -34,7 +34,6 @@ training set for reference.
 Pruning does most of the work here: weak trials are stopped after a few epochs instead of
 running to the end.
 
-
 ### Walkthrough: baseline CNN
 
 <a href="https://colab.research.google.com/github/rezamirjaliliphd/cnn-optuna-cifar10/blob/main/Cfar10%20CNN.ipynb" target="_blank" rel="noopener"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>

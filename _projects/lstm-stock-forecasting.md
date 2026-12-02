@@ -28,7 +28,6 @@ A model tuned only on squared error can score well by lagging the series by one 
 tomorrow's price is close to today's. Reporting dollar-scale error and directional accuracy
 against a naive baseline is the natural next step.
 
-
 ### Walkthrough
 
 <a href="https://colab.research.google.com/github/rezamirjaliliphd/lstm-stock-prediction/blob/main/Lstm%20apple%20stock.ipynb" target="_blank" rel="noopener"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>

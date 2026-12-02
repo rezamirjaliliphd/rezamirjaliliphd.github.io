@@ -31,7 +31,6 @@ briefly on a literary corpus — OPUS Books is stylistically far from the model'
 distribution, and three epochs is not enough to close that gap. The relative improvement is
 the meaningful signal.
 
-
 ### Walkthrough
 
 <a href="https://colab.research.google.com/github/rezamirjaliliphd/t5-translation-opus/blob/main/t5-translation-opus.ipynb" target="_blank" rel="noopener"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>
