@@ -1222,7 +1222,9 @@ table.table-sm th {
   }
 
   .project-tile-title {
-    margin: 0 0 0.5rem;
+    margin: 0 0 0.5rem !important;
+    padding: 0;
+    border: 0;
     font-size: var(--rm-h3);
     line-height: 1.3;
 
@@ -1243,7 +1245,6 @@ table.table-sm th {
 
   .project-tile-text {
     display: -webkit-box;
-    flex: 1;
     margin-bottom: 1rem;
     overflow: hidden;
     font-size: 0.9rem;
@@ -1255,6 +1256,7 @@ table.table-sm th {
 
   .project-tile-footer {
     display: flex;
+    margin-top: auto;
     align-items: center;
     justify-content: space-between;
     padding-top: 0.75rem;
