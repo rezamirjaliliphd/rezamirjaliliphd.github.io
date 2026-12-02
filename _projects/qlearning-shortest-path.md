@@ -31,4 +31,19 @@ the same question as asking whether an agent can learn to generate good columns.
 difference is only in scale: from a 16-node grid with hard-penalised arcs to an ESPPRC over
 hundreds of nodes with resource windows.
 
+
+### Notebook
+
+<a href="https://colab.research.google.com/github/rezamirjaliliphd/Q_learning_shortest_path/blob/main/QLearning%20Shortest%20path.ipynb" target="_blank" rel="noopener"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>
+
+{::nomarkdown}
+{% assign jupyter_path = "assets/jupyter/qlearning-shortest-path.ipynb" | relative_url %}
+{% capture notebook_exists %}{% file_exists assets/jupyter/qlearning-shortest-path.ipynb %}{% endcapture %}
+{% if notebook_exists == "true" %}
+  {% jupyter_notebook jupyter_path %}
+{% else %}
+  <p>The notebook could not be loaded. It is on <a href="https://github.com/rezamirjaliliphd/Q_learning_shortest_path">GitHub</a>.</p>
+{% endif %}
+{:/nomarkdown}
+
 [Code on GitHub](https://github.com/rezamirjaliliphd/Q_learning_shortest_path)
