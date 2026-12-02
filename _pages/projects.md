@@ -6,7 +6,7 @@ description: Research on exact and learning-augmented optimization, alongside ap
 nav: true
 nav_order: 3
 display_categories: [Research, Applied ML]
-horizontal: true
+horizontal: false
 ---
 
 <!-- pages/projects.md -->
@@ -29,7 +29,7 @@ horizontal: true
     </div>
   </div>
   {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3">
     {% for project in sorted_projects %}
       {% include projects.liquid %}
     {% endfor %}
@@ -55,7 +55,7 @@ horizontal: true
     </div>
   </div>
   {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3">
     {% for project in sorted_projects %}
       {% include projects.liquid %}
     {% endfor %}
