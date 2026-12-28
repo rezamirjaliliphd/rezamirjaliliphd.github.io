@@ -399,6 +399,65 @@ def path_construction() -> list[str]:
     return body
 
 
+def margin_clusters() -> list[str]:
+    """Three point clouds, each separated from the rest by a margin band."""
+    body = []
+    centers = [((330, 250), TEAL), ((850, 230), AMBER), ((600, 560), ROSE)]
+    # margin bands between the clouds
+    for (x1, y1, x2, y2) in [(590, 60, 590, 380), (180, 430, 1020, 380)]:
+        body.append(line(x1, y1, x2, y2, SLATE_LIGHT, 2.5, 0.6))
+    for (x1, y1, x2, y2) in [(540, 60, 540, 380), (640, 60, 640, 380),
+                             (180, 380, 1020, 330), (180, 480, 1020, 430)]:
+        body.append(line(x1, y1, x2, y2, SLATE_LIGHT, 1.8, 0.35, dash="8 10"))
+    for (cx, cy), col in centers:
+        body.append(dot(cx, cy, 120, col, 0.06))
+        for _ in range(16):
+            a = random.uniform(0, 2 * math.pi)
+            r = random.uniform(10, 95)
+            body.append(dot(cx + r * math.cos(a), cy + 0.8 * r * math.sin(a), 9, col, 0.9))
+    return body
+
+
+def price_intervals() -> list[str]:
+    """Each item has an interval of equally optimal prices; one price is chosen per interval."""
+    body = []
+    random.seed(41)
+    n = 9
+    for i in range(n):
+        x = 190 + i * 105
+        lo = random.uniform(200, 380)
+        hi = lo + random.uniform(120, 300)
+        body.append(line(x, lo, x, hi, SLATE_LIGHT, 10, 0.35))
+        body.append(line(x - 18, lo, x + 18, lo, SLATE_LIGHT, 2.5, 0.6))
+        body.append(line(x - 18, hi, x + 18, hi, SLATE_LIGHT, 2.5, 0.6))
+        y = random.uniform(lo + 20, hi - 20)
+        body.append(dot(x, y, 20, TEAL, 0.22))
+        body.append(dot(x, y, 11, TEAL))
+    d = "M 150 640 C 400 600, 600 520, 1050 470"
+    body.append(path(d, AMBER, 3.5, 0.8))
+    return body
+
+
+def network_design() -> list[str]:
+    """Candidate sites on a map; a few open sites serve demand points."""
+    body = []
+    random.seed(53)
+    demand = [(random.uniform(120, 1080), random.uniform(90, 660)) for _ in range(60)]
+    sites = [(300, 300), (650, 470), (900, 230)]
+    cands = [(random.uniform(150, 1050), random.uniform(120, 630)) for _ in range(14)]
+    for x, y in demand:
+        sx, sy = min(sites, key=lambda p: (p[0] - x) ** 2 + (p[1] - y) ** 2)
+        body.append(line(sx, sy, x, y, SLATE_LIGHT, 1.4, 0.3))
+    for x, y in demand:
+        body.append(dot(x, y, 6, SLATE_LIGHT, 0.8))
+    for x, y in cands:
+        body.append(dot(x, y, 11, SLATE, 0.9))
+    for x, y in sites:
+        body.append(dot(x, y, 30, TEAL, 0.22))
+        body.append(dot(x, y, 16, TEAL))
+    return body
+
+
 MOTIFS = {
     "mothership-routing": (mothership_routing, 7),
     "drl-pricing": (branch_tree, 11),
@@ -410,6 +469,9 @@ MOTIFS = {
     "t5-translation": (seq2seq, 29),
     "qlearning-path": (grid_policy, 31),
     "espprc-gnn-rl": (path_construction, 37),
+    "margin-clustering": (margin_clusters, 43),
+    "dual-prices": (price_intervals, 47),
+    "network-design": (network_design, 53),
 }
 
 if __name__ == "__main__":
