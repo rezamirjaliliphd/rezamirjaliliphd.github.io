@@ -438,6 +438,26 @@ def price_intervals() -> list[str]:
     return body
 
 
+def network_design() -> list[str]:
+    """Candidate sites on a map; a few open sites serve demand points."""
+    body = []
+    random.seed(53)
+    demand = [(random.uniform(120, 1080), random.uniform(90, 660)) for _ in range(60)]
+    sites = [(300, 300), (650, 470), (900, 230)]
+    cands = [(random.uniform(150, 1050), random.uniform(120, 630)) for _ in range(14)]
+    for x, y in demand:
+        sx, sy = min(sites, key=lambda p: (p[0] - x) ** 2 + (p[1] - y) ** 2)
+        body.append(line(sx, sy, x, y, SLATE_LIGHT, 1.4, 0.3))
+    for x, y in demand:
+        body.append(dot(x, y, 6, SLATE_LIGHT, 0.8))
+    for x, y in cands:
+        body.append(dot(x, y, 11, SLATE, 0.9))
+    for x, y in sites:
+        body.append(dot(x, y, 30, TEAL, 0.22))
+        body.append(dot(x, y, 16, TEAL))
+    return body
+
+
 MOTIFS = {
     "mothership-routing": (mothership_routing, 7),
     "drl-pricing": (branch_tree, 11),
@@ -451,6 +471,7 @@ MOTIFS = {
     "espprc-gnn-rl": (path_construction, 37),
     "margin-clustering": (margin_clusters, 43),
     "dual-prices": (price_intervals, 47),
+    "network-design": (network_design, 53),
 }
 
 if __name__ == "__main__":
