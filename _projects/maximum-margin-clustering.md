@@ -7,7 +7,7 @@ importance: 2
 category: Research
 ---
 
-*Operations research + machine learning.* An optimization method for a learning model.
+_Operations research + machine learning._ An optimization method for a learning model.
 
 Maximum-margin clustering is the unsupervised counterpart of the support vector machine. Instead
 of learning a separator for labels that are given, it chooses the labels: the points are split

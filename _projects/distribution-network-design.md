@@ -7,7 +7,7 @@ importance: 2
 category: Research
 ---
 
-*Machine learning + operations research.* An industry engagement under a non-disclosure
+_Machine learning + operations research._ An industry engagement under a non-disclosure
 agreement. The partner, its sites and its costs are not named here; results are given as
 percentages and counts only.
 

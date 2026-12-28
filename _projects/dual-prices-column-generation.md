@@ -7,7 +7,7 @@ importance: 2
 category: Research
 ---
 
-*Operations research + machine learning.* A column-generation question, tested against a learned rule.
+_Operations research + machine learning._ A column-generation question, tested against a learned rule.
 
 Column generation solves large linear programs by adding variables only when they are needed.
 Each round, the restricted problem's dual prices tell the pricing step which variables to look for.
