@@ -36,17 +36,36 @@ ninja.data = [{
           section: "News",},{id: "news-completed-the-mlops-and-llmops-specializations-at-duke-university",
           title: 'Completed the MLOps and LLMOps specializations at Duke University.',
           description: "",
-          section: "News",},{id: "news-defended-and-completed-my-ph-d-in-industrial-engineering-at-the-university-of-houston-tada",
-          title: 'Defended and completed my Ph.D. in Industrial Engineering at the University of Houston....',
-          description: "",
           section: "News",},{id: "news-new-preprint-on-arxiv-resource-based-time-and-cost-prediction-in-project-networks-applying-graph-neural-networks-to-project-scheduling",
           title: 'New preprint on arXiv: Resource-Based Time and Cost Prediction in Project Networks, applying...',
+          description: "",
+          section: "News",},{id: "news-defended-my-ph-d-in-industrial-engineering-at-the-university-of-houston-the-degree-was-conferred-on-august-21-2026-tada",
+          title: 'Defended my Ph.D. in Industrial Engineering at the University of Houston; the degree...',
+          description: "",
+          section: "News",},{id: "news-started-as-a-research-scientist-associate-at-the-systems-optimization-and-computing-laboratory-university-of-houston",
+          title: 'Started as a Research Scientist Associate at the Systems Optimization and Computing Laboratory,...',
+          description: "",
+          section: "News",},{id: "news-submitted-delayed-floor-smoothing-and-chvátal-gomory-closures-of-packing-polyhedra-to-operations-research-letters",
+          title: 'Submitted “Delayed Floor Smoothing and Chvátal–Gomory Closures of Packing Polyhedra” to Operations Research...',
+          description: "",
+          section: "News",},{id: "news-new-project-pages-exact-maximum-margin-clustering-dual-prices-in-column-generation-exact-pricing-for-many-origin-destination-pairs-and-data-driven-distribution-network-design",
+          title: 'New project pages: exact maximum-margin clustering, dual prices in column generation, exact pricing...',
           description: "",
           section: "News",},{id: "projects-cnn-hyperparameter-search-on-cifar-10",
           title: 'CNN hyperparameter search on CIFAR-10',
           description: "Optuna-driven tuning of a convolutional network, optimising for search efficiency rather than raw accuracy.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/cnn-hyperparameter-search/";
+            },},{id: "projects-data-driven-distribution-network-design",
+          title: 'data-driven distribution network design',
+          description: "Forecasting, stochastic demand scenarios and facility optimization for where a company should run distribution, done for an industry partner under NDA.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/distribution-network-design/";
+            },},{id: "projects-choosing-dual-prices-in-column-generation",
+          title: 'choosing dual prices in column generation',
+          description: "When many dual prices give the same bound, which one a column generator uses changes how long the solve takes.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/dual-prices-column-generation/";
             },},{id: "projects-learned-path-construction-for-espprc-pricing",
           title: 'learned path construction for ESPPRC pricing',
           description: "A graph neural network policy, trained with REINFORCE, that builds resource-feasible negative reduced-cost paths for column-generation pricing.",
@@ -67,11 +86,21 @@ ninja.data = [{
           description: "An LSTM trained on eight years of AAPL data, judged on direction rather than on loss.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/lstm-stock-forecasting/";
+            },},{id: "projects-exact-maximum-margin-clustering",
+          title: 'exact maximum-margin clustering',
+          description: "Proving that a maximum-margin clustering is optimal, not just good, on instances where a commercial solver&#39;s compact model cannot.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/maximum-margin-clustering/";
             },},{id: "projects-support-vehicle-drone-routing",
           title: 'support-vehicle drone routing',
           description: "An exact branch-price-and-cut algorithm that aggregates sortie columns across identical drones, and what it shows about sortie flexibility, hovering and support-only operation.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/mothership-drone-routing/";
+            },},{id: "projects-exact-pricing-for-many-origin-destination-pairs",
+          title: 'exact pricing for many origin–destination pairs',
+          description: "A faster exact pricing method for column generation when every route can start and end at many different points.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/multi-od-pricing/";
             },},{id: "projects-network-resilience-after-snow-storms",
           title: 'network resilience after snow storms',
           description: "Measuring and forecasting how New York City&#39;s transportation network recovers from winter storms.",
