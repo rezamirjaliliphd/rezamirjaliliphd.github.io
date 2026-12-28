@@ -44,14 +44,24 @@
 - title: Experience
   type: time_table
   contents:
+    - title: Research Scientist Associate
+      institution: Systems Optimization and Computing Laboratory (SOCL), University of Houston
+      year: 2026 - 2027
+      description:
+        - Distribution network design for an industry partner under NDA (machine learning + operations research); with weekly
+          updates, freight-cost error fell from 36.4% to 15.9%, and the network decision held in all four scenario samples.
+        - Exact maximum-margin clustering (operations research + machine learning); certified 63 of 84 instances optimal, against
+          at most 45 for a compact Gurobi formulation under equal solver work.
+        - Dual prices in column generation (operations research + machine learning); 13.7-15.9% less root LP time than three
+          established price-choice rules on 160 assignment instances.
     - title: Research Assistant
       institution: Systems Optimization and Computing Laboratory (SOCL), University of Houston
-      year: 2020 - 2026
+      year: 2020 - Aug 2026
       description:
         - Built an exact branch-price-and-cut algorithm for the Support-Vehicle Drone Routing Problem around an
           aggregated master formulation, proving optimality for 420 of 600 instances against 218 for a compact formulation.
         - Developed a bidirectional ESPPRC labeling algorithm that shares partial-path searches across launch-retrieval
-          pairs, with 2.43x faster pricing across 3,500 frozen pricing families and 1.27x faster branch-and-price.
+          pairs; it reached the certified root bound 3.33x faster than pricing each pair separately on 540 instances.
         - Derived pricing-subproblem dominance, a dual-dependent rule that skips pricing problems while preserving the
           optimality certificate.
         - Developed a Benders decomposition for the Support-Vehicle Drone Routing Problem; on one 50-customer instance
